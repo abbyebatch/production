@@ -2724,7 +2724,7 @@
     "make": "Kyocera",
     "dateentered": "2026-09-25",
     "delivery": "2026-10-26",
-    "stage": "Assembly Complete",
+    "stage": "Shipped",
     "notes": ""
   },
   {
@@ -2889,7 +2889,7 @@
     "make": "Konica Minolta",
     "dateentered": "2026-10-16",
     "delivery": "2026-11-02",
-    "stage": "Queued",
+    "stage": "Delivered",
     "notes": "11/23"
   },
   {
@@ -2900,7 +2900,7 @@
     "make": "Konica Minolta",
     "dateentered": "2026-10-16",
     "delivery": "2026-11-02",
-    "stage": "Queued",
+    "stage": "Delivered",
     "notes": "11/23"
   },
   {
@@ -2911,7 +2911,7 @@
     "make": "Konica Minolta",
     "dateentered": "2026-10-16",
     "delivery": "2026-11-02",
-    "stage": "Queued",
+    "stage": "Shipped",
     "notes": "11/23"
   },
   {
@@ -2922,7 +2922,7 @@
     "make": "Konica Minolta",
     "dateentered": "2026-10-16",
     "delivery": "2026-11-02",
-    "stage": "Queued",
+    "stage": "Shipped",
     "notes": "11/23"
   },
   {
@@ -2933,7 +2933,7 @@
     "make": "Konica Minolta",
     "dateentered": "2026-10-16",
     "delivery": "2026-11-02",
-    "stage": "Queued",
+    "stage": "Shipped",
     "notes": "11/23"
   },
   {
@@ -2944,7 +2944,7 @@
     "make": "Konica Minolta",
     "dateentered": "2026-10-16",
     "delivery": "2026-11-02",
-    "stage": "Queued",
+    "stage": "Shipped",
     "notes": "11/23"
   },
   {
@@ -2955,7 +2955,7 @@
     "make": "Konica Minolta",
     "dateentered": "2026-10-16",
     "delivery": "2026-11-02",
-    "stage": "Queued",
+    "stage": "Shipped",
     "notes": "11/23"
   },
   {
@@ -2988,7 +2988,7 @@
     "make": "",
     "dateentered": "2026-10-22",
     "delivery": "2026-11-05",
-    "stage": "Ready to Deliver",
+    "stage": "Delivered",
     "notes": ""
   },
   {
@@ -3109,7 +3109,7 @@
     "make": "Kyocera",
     "dateentered": "2026-10-27",
     "delivery": "2026-11-10",
-    "stage": "Delivered",
+    "stage": "On Order (Backordered)",
     "notes": "11/17"
   },
   {
@@ -3120,7 +3120,7 @@
     "make": "Kyocera",
     "dateentered": "2026-10-27",
     "delivery": "2026-11-10",
-    "stage": "Queued",
+    "stage": "Delivered",
     "notes": "11/20 2PM"
   },
   {
@@ -3142,7 +3142,7 @@
     "make": "Kyocera",
     "dateentered": "2026-10-28",
     "delivery": "2026-11-11",
-    "stage": "Queued",
+    "stage": "Delivered",
     "notes": " 11/20"
   },
   {
@@ -3307,7 +3307,7 @@
     "make": "",
     "dateentered": "2026-11-12",
     "delivery": "2026-11-19",
-    "stage": "Queued",
+    "stage": "Delivered",
     "notes": "11/19"
   },
   {
@@ -3340,7 +3340,7 @@
     "make": "",
     "dateentered": "2026-11-13",
     "delivery": "2026-11-15",
-    "stage": "In Stock",
+    "stage": "Delivered",
     "notes": "11/19"
   }
 ]
