@@ -3032,7 +3032,7 @@
     "make": "",
     "dateentered": "2026-10-22",
     "delivery": "2026-11-05",
-    "stage": "Queued",
+    "stage": "Delivered",
     "notes": "RSVD 12/4"
   },
   {
@@ -3043,7 +3043,7 @@
     "make": "",
     "dateentered": "2026-10-22",
     "delivery": "2026-11-05",
-    "stage": "Assembly Complete",
+    "stage": "Delivered",
     "notes": "RSVD 12/4"
   },
   {
@@ -3054,7 +3054,7 @@
     "make": "",
     "dateentered": "2026-10-22",
     "delivery": "2026-11-05",
-    "stage": "Assembly Complete",
+    "stage": "Delivered",
     "notes": "RSVD 12/4"
   },
   {
@@ -3065,7 +3065,7 @@
     "make": "",
     "dateentered": "2026-10-22",
     "delivery": "2026-11-05",
-    "stage": "Assembly Complete",
+    "stage": "Delivered",
     "notes": "RSVD 12/4"
   },
   {
@@ -3109,7 +3109,7 @@
     "make": "Kyocera",
     "dateentered": "2026-10-27",
     "delivery": "2026-11-10",
-    "stage": "On Order (Backordered)",
+    "stage": "Shipped",
     "notes": "Awaiting on the Booklet Finisher to come in and then we can ship out"
   },
   {
@@ -3164,7 +3164,7 @@
     "make": "Kyocera",
     "dateentered": "2026-11-02",
     "delivery": "2026-11-04",
-    "stage": "Ready to Deliver",
+    "stage": "Delivered",
     "notes": "Has been delivered to SVOE"
   },
   {
@@ -3197,7 +3197,7 @@
     "make": "Kyocera",
     "dateentered": "2026-11-05",
     "delivery": "2026-11-19",
-    "stage": "In Stock",
+    "stage": "Delivered",
     "notes": "Left VM for delivery. Followed up again 11/30"
   },
   {
@@ -3208,7 +3208,7 @@
     "make": "",
     "dateentered": "2026-11-10",
     "delivery": "2026-11-24",
-    "stage": "In Stock",
+    "stage": "Queued",
     "notes": "RSVD 12/7 "
   },
   {
@@ -3230,7 +3230,7 @@
     "make": "Kyocera",
     "dateentered": "2026-11-09",
     "delivery": "2026-11-23",
-    "stage": "Received",
+    "stage": "Queued",
     "notes": "RSVD 12/9 Left VM with Ashley to call me back to schedule. Machine ETA 12/1"
   },
   {
@@ -3241,7 +3241,7 @@
     "make": "Kyocera",
     "dateentered": "2026-11-09",
     "delivery": "2026-11-23",
-    "stage": "Received",
+    "stage": "In Stock",
     "notes": "RSVD 12/10 Left VM with Ashley to call me back to schedule"
   },
   {
@@ -3252,7 +3252,7 @@
     "make": "Kyocera",
     "dateentered": "2026-11-09",
     "delivery": "2026-11-23",
-    "stage": "Received",
+    "stage": "Queued",
     "notes": "RSVD 12/10 Left VM with Ashley to call me back to schedule"
   },
   {
@@ -3274,7 +3274,7 @@
     "make": "Kyocera",
     "dateentered": "2026-11-09",
     "delivery": "2026-11-23",
-    "stage": "Received",
+    "stage": "Queued",
     "notes": "RSVD 12/9 Left VM with Ashley to call me back to schedule"
   },
   {
@@ -3296,7 +3296,7 @@
     "make": "Kyocera",
     "dateentered": "2026-11-09",
     "delivery": "2026-11-11",
-    "stage": "Received",
+    "stage": "In Stock",
     "notes": "Waiting on Network to be setup onsite with WRMC. Mitchell is aware."
   },
   {
@@ -3318,7 +3318,7 @@
     "make": "Kyocera",
     "dateentered": "2026-11-12",
     "delivery": "2026-11-26",
-    "stage": "Received",
+    "stage": "Queued",
     "notes": "12/10. Machine and Accessories ETA 12/1"
   },
   {
@@ -3329,7 +3329,7 @@
     "make": "",
     "dateentered": "2026-11-12",
     "delivery": "2026-11-26",
-    "stage": "In Stock",
+    "stage": "Queued",
     "notes": "12/10"
   },
   {
@@ -3342,5 +3342,203 @@
     "delivery": "2026-11-15",
     "stage": "Delivered",
     "notes": "11/19"
+  },
+  {
+    "machineid": "",
+    "order": "SO151191",
+    "customer": "Colcord School District No 4",
+    "model": "No ETA for Shipping Yet E87740dn",
+    "make": "",
+    "dateentered": "2026-12-02",
+    "delivery": "2026-12-16",
+    "stage": "Received",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SO151192",
+    "customer": "Colcord School District No 4",
+    "model": "No ETA for Shipping Yet E87740dn",
+    "make": "",
+    "dateentered": "2026-12-02",
+    "delivery": "2026-12-16",
+    "stage": "Received",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SO151193",
+    "customer": "Colcord School District No 4",
+    "model": "No ETA for Shipping YetE78635z w/Finisher",
+    "make": "",
+    "dateentered": "2026-12-02",
+    "delivery": "2026-12-16",
+    "stage": "Received",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SO151194",
+    "customer": "Colcord School District No 4",
+    "model": "NO ETA for Shipping Yet E78635z w/Finisher",
+    "make": "",
+    "dateentered": "2026-12-02",
+    "delivery": "2026-12-16",
+    "stage": "Received",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SO151195",
+    "customer": "Colcord School District No 4",
+    "model": "No ETA for Shipping Yet E78635z",
+    "make": "",
+    "dateentered": "2026-12-02",
+    "delivery": "2026-12-04",
+    "stage": "Received",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SO151196",
+    "customer": "Colcord School District No 4",
+    "model": "No ETA for Shipping Yet E78625z",
+    "make": "",
+    "dateentered": "2026-12-02",
+    "delivery": "2026-12-04",
+    "stage": "Received",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SO151199",
+    "customer": "Colcord School District No 4",
+    "model": "PaperCut",
+    "make": "Kyocera",
+    "dateentered": "2026-12-02",
+    "delivery": "2026-12-16",
+    "stage": "Received",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SO151168",
+    "customer": "Marshalltown Company",
+    "model": "PaperCut - 2 Yr Renewal",
+    "make": "Kyocera",
+    "dateentered": "2026-12-01",
+    "delivery": "2026-12-03",
+    "stage": "Ready to Deliver",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SO151203",
+    "customer": "Orthopaedic & Joint Preservation Center of AR PA",
+    "model": "PaperCut 1 Yr Renewal",
+    "make": "Kyocera",
+    "dateentered": "2026-12-02",
+    "delivery": "2026-12-09",
+    "stage": "Ready to Deliver",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SC8315-1.2-1",
+    "customer": "Pinnacle Mgmt Services dba Hunt Ventures",
+    "model": "On Order Pending ETA RSVD 12/18 MZ3501ci",
+    "make": "",
+    "dateentered": "2026-12-03",
+    "delivery": "2026-12-17",
+    "stage": "On Order (Backordered)",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SC8315-1.2-2",
+    "customer": "Pinnacle Mgmt Services dba Hunt Ventures",
+    "model": "On Order Pending ETA RSVD 12/18 MZ3501ci",
+    "make": "",
+    "dateentered": "2026-12-03",
+    "delivery": "2026-12-17",
+    "stage": "On Order (Backordered)",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SC8315-1.2-3",
+    "customer": "Pinnacle Mgmt Services dba Hunt Ventures",
+    "model": "On Order Pending ETA RSVD 12/18 MZ3501ci",
+    "make": "",
+    "dateentered": "2026-12-03",
+    "delivery": "2026-12-17",
+    "stage": "On Order (Backordered)",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SC8315-2.1-1",
+    "customer": "Pinnacle Mgmt Services dba Hunt Ventures",
+    "model": "On Order Pending ETA RSVD 12/18 MZ2501ci",
+    "make": "",
+    "dateentered": "2026-12-03",
+    "delivery": "2026-12-17",
+    "stage": "On Order (Backordered)",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SC8285-1.1-1",
+    "customer": "Premier Aesthetics PLLC",
+    "model": "Backordered ETA E40040dn",
+    "make": "Konica Minolta",
+    "dateentered": "2026-12-01",
+    "delivery": "2026-12-15",
+    "stage": "Received",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SC8318-1.1-1",
+    "customer": "RWL Bariatric Management LLC",
+    "model": "Add to 13983 (Tanner ASAP)",
+    "make": "",
+    "dateentered": "2026-12-03",
+    "delivery": "2026-12-05",
+    "stage": "Ready to Deliver",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SC8320-1.1-1",
+    "customer": "RWL Medical Services LLC",
+    "model": "Add to 12915 (Tanner ASAP)",
+    "make": "",
+    "dateentered": "2026-12-03",
+    "delivery": "2026-12-05",
+    "stage": "Ready to Deliver",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SC8266-1.1-1",
+    "customer": "True Dermatology PLLC",
+    "model": "On Order Pending ETA PA4500x",
+    "make": "",
+    "dateentered": "2026-11-23",
+    "delivery": "2026-12-21",
+    "stage": "Received",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SC8323-1.1-1",
+    "customer": "Wendy Cassady Speech Pathology Inc dba Cassady Children's Center",
+    "model": "On Order Pending ETA MZ4001ci TIERED COLOR",
+    "make": "",
+    "dateentered": "2026-12-03",
+    "delivery": "2026-12-17",
+    "stage": "Received",
+    "notes": ""
   }
 ]
