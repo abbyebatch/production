@@ -3219,7 +3219,7 @@
     "make": "Kyocera",
     "dateentered": "2026-11-09",
     "delivery": "2026-11-23",
-    "stage": "Received",
+    "stage": "Queued",
     "notes": "12/16 Per Ashley"
   },
   {
@@ -3241,7 +3241,7 @@
     "make": "Kyocera",
     "dateentered": "2026-11-09",
     "delivery": "2026-11-23",
-    "stage": "In Stock",
+    "stage": "Queued",
     "notes": "12/16 Per Ashley"
   },
   {
@@ -3351,7 +3351,7 @@
     "make": "",
     "dateentered": "2026-12-02",
     "delivery": "2026-12-16",
-    "stage": "On Order (Backordered)",
+    "stage": "Received",
     "notes": "No ETA for Shipping Yet"
   },
   {
@@ -3362,7 +3362,7 @@
     "make": "",
     "dateentered": "2026-12-02",
     "delivery": "2026-12-16",
-    "stage": "On Order (Backordered)",
+    "stage": "Received",
     "notes": "No ETA for Shipping Yet"
   },
   {
@@ -3373,7 +3373,7 @@
     "make": "",
     "dateentered": "2026-12-02",
     "delivery": "2026-12-16",
-    "stage": "On Order (Backordered)",
+    "stage": "Received",
     "notes": "No ETA for Shipping Yet"
   },
   {
@@ -3384,7 +3384,7 @@
     "make": "",
     "dateentered": "2026-12-02",
     "delivery": "2026-12-16",
-    "stage": "On Order (Backordered)",
+    "stage": "Received",
     "notes": "No ETA for Shipping Yet"
   },
   {
@@ -3395,7 +3395,7 @@
     "make": "",
     "dateentered": "2026-12-02",
     "delivery": "2026-12-04",
-    "stage": "On Order (Backordered)",
+    "stage": "Received",
     "notes": "No ETA for Shipping Yet"
   },
   {
@@ -3406,7 +3406,7 @@
     "make": "",
     "dateentered": "2026-12-02",
     "delivery": "2026-12-04",
-    "stage": "On Order (Backordered)",
+    "stage": "Received",
     "notes": "No ETA for Shipping Yet"
   },
   {
@@ -3417,7 +3417,7 @@
     "make": "Kyocera",
     "dateentered": "2026-12-02",
     "delivery": "2026-12-16",
-    "stage": "On Order (Backordered)",
+    "stage": "Received",
     "notes": "No ETA for Shipping Yet"
   },
   {
@@ -3494,7 +3494,7 @@
     "make": "Konica Minolta",
     "dateentered": "2026-12-01",
     "delivery": "2026-12-15",
-    "stage": "On Order (Backordered)",
+    "stage": "Received",
     "notes": "Backordered pending Manufacturer ETA"
   },
   {
@@ -3527,7 +3527,7 @@
     "make": "",
     "dateentered": "2026-11-23",
     "delivery": "2026-12-21",
-    "stage": "On Order (Backordered)",
+    "stage": "Received",
     "notes": "Ordered, no ETA currently"
   },
   {
@@ -3538,7 +3538,7 @@
     "make": "",
     "dateentered": "2026-12-03",
     "delivery": "2026-12-17",
-    "stage": "On Order (Backordered)",
+    "stage": "Received",
     "notes": "Ordered, No ETA currently"
   }
 ]
