@@ -2614,7 +2614,7 @@
     "make": "Kyocera",
     "dateentered": "2026-09-25",
     "delivery": "2026-10-26",
-    "stage": "Delivered",
+    "stage": "Ready to Deliver",
     "notes": ""
   },
   {
@@ -2647,7 +2647,7 @@
     "make": "Kyocera",
     "dateentered": "2026-09-25",
     "delivery": "2026-10-26",
-    "stage": "Delivered",
+    "stage": "Ready to Deliver",
     "notes": ""
   },
   {
@@ -2658,7 +2658,7 @@
     "make": "Kyocera",
     "dateentered": "2026-09-25",
     "delivery": "2026-10-26",
-    "stage": "Delivered",
+    "stage": "Ready to Deliver",
     "notes": ""
   },
   {
@@ -2669,7 +2669,7 @@
     "make": "Kyocera",
     "dateentered": "2026-09-25",
     "delivery": "2026-10-26",
-    "stage": "Delivered",
+    "stage": "Ready to Deliver",
     "notes": ""
   },
   {
@@ -2680,7 +2680,7 @@
     "make": "Kyocera",
     "dateentered": "2026-09-25",
     "delivery": "2026-10-26",
-    "stage": "Delivered",
+    "stage": "Ready to Deliver",
     "notes": ""
   },
   {
@@ -3109,7 +3109,7 @@
     "make": "Kyocera",
     "dateentered": "2026-10-27",
     "delivery": "2026-11-10",
-    "stage": "Shipped",
+    "stage": "Queued",
     "notes": "Awaiting on the Booklet Finisher to come in and then we can ship out"
   },
   {
@@ -3175,7 +3175,7 @@
     "make": "Kyocera",
     "dateentered": "2026-11-04",
     "delivery": "2026-11-18",
-    "stage": "Received",
+    "stage": "In Stock",
     "notes": "Late January for install"
   },
   {
@@ -3186,7 +3186,7 @@
     "make": "Kyocera",
     "dateentered": "2026-11-04",
     "delivery": "2026-11-18",
-    "stage": "Received",
+    "stage": "In Stock",
     "notes": "Late January for install"
   },
   {
@@ -3263,7 +3263,7 @@
     "make": "Kyocera",
     "dateentered": "2026-11-09",
     "delivery": "2026-11-23",
-    "stage": "Received",
+    "stage": "Queued",
     "notes": " 12/15 Per Ashley"
   },
   {
@@ -3296,7 +3296,7 @@
     "make": "Kyocera",
     "dateentered": "2026-11-09",
     "delivery": "2026-11-11",
-    "stage": "In Stock",
+    "stage": "Queued",
     "notes": "Waiting on Network to be setup onsite with WRMC. Mitchell is aware."
   },
   {
@@ -3318,7 +3318,7 @@
     "make": "Kyocera",
     "dateentered": "2026-11-12",
     "delivery": "2026-11-26",
-    "stage": "Queued",
+    "stage": "Delivered",
     "notes": "12/11"
   },
   {
@@ -3329,7 +3329,7 @@
     "make": "",
     "dateentered": "2026-11-12",
     "delivery": "2026-11-26",
-    "stage": "Queued",
+    "stage": "Delivered",
     "notes": "12/11"
   },
   {
@@ -3417,7 +3417,7 @@
     "make": "Kyocera",
     "dateentered": "2026-12-02",
     "delivery": "2026-12-16",
-    "stage": "Received",
+    "stage": "Ready to Deliver",
     "notes": "No ETA for Shipping Yet"
   },
   {
@@ -3450,7 +3450,7 @@
     "make": "",
     "dateentered": "2026-12-03",
     "delivery": "2026-12-17",
-    "stage": "On Order (Backordered)",
+    "stage": "Received",
     "notes": "No ETA yet RSVD 12/18"
   },
   {
@@ -3461,7 +3461,7 @@
     "make": "",
     "dateentered": "2026-12-03",
     "delivery": "2026-12-17",
-    "stage": "On Order (Backordered)",
+    "stage": "Received",
     "notes": "No ETA yet RSVD 12/18"
   },
   {
@@ -3472,7 +3472,7 @@
     "make": "",
     "dateentered": "2026-12-03",
     "delivery": "2026-12-17",
-    "stage": "On Order (Backordered)",
+    "stage": "Received",
     "notes": "No ETA yet RSVD 12/18"
   },
   {
@@ -3483,7 +3483,7 @@
     "make": "",
     "dateentered": "2026-12-03",
     "delivery": "2026-12-17",
-    "stage": "On Order (Backordered)",
+    "stage": "Received",
     "notes": "No ETA yet RSVD 12/18"
   },
   {
@@ -3505,7 +3505,7 @@
     "make": "",
     "dateentered": "2026-12-03",
     "delivery": "2026-12-05",
-    "stage": "Ready to Deliver",
+    "stage": "Delivered",
     "notes": "Tanner to delivery"
   },
   {
@@ -3516,7 +3516,7 @@
     "make": "",
     "dateentered": "2026-12-03",
     "delivery": "2026-12-05",
-    "stage": "Ready to Deliver",
+    "stage": "Delivered",
     "notes": "Tanner to Deliver"
   },
   {
@@ -3538,7 +3538,7 @@
     "make": "",
     "dateentered": "2026-12-03",
     "delivery": "2026-12-17",
-    "stage": "Received",
+    "stage": "Queued",
     "notes": "Ordered, No ETA currently"
   },
   {
@@ -3571,7 +3571,51 @@
     "make": "",
     "dateentered": "2026-12-08",
     "delivery": "2026-12-10",
-    "stage": "Ready to Deliver",
+    "stage": "Delivered",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SO151344",
+    "customer": "Northside Queens, Inc",
+    "model": "PC Hive",
+    "make": "Kyocera",
+    "dateentered": "2026-12-10",
+    "delivery": "2027-01-04",
+    "stage": "Received",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SC8338-1",
+    "customer": "Northside Queens, Inc",
+    "model": "MZ3501ci - Early January",
+    "make": "Kyocera",
+    "dateentered": "2026-12-10",
+    "delivery": "2027-01-04",
+    "stage": "Received",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SC8324-1.2-1",
+    "customer": "Team 1 Supplier Service LLC",
+    "model": "RSVD 12/23 Left VM MZ5001ci",
+    "make": "",
+    "dateentered": "2026-12-08",
+    "delivery": "2026-12-22",
+    "stage": "Received",
+    "notes": ""
+  },
+  {
+    "machineid": "",
+    "order": "SO151343",
+    "customer": "Bekaert Corp",
+    "model": "MZ4001ci",
+    "make": "Kyocera",
+    "dateentered": "2026-12-10",
+    "delivery": "2026-12-24",
+    "stage": "In Stock",
     "notes": ""
   }
 ]
